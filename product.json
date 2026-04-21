@@ -1,0 +1,23 @@
+{
+  "name": "XML Formatter Pro",
+  "slug": "xml-formatter-pro",
+  "description": "Professional XML formatter, validator and converter with syntax highlighting, tree view, and minification",
+  "price": "$19",
+  "category": "developer_tools",
+  "tech_stack": ["html", "vanilla-js", "tailwind"],
+  "features": [
+    "XML format/beautify with customizable indentation",
+    "XML validation with detailed error messages",
+    "XML to JSON conversion",
+    "XML minification",
+    "Syntax highlighting",
+    "Tree view navigation",
+    "Copy to clipboard"
+  ],
+  "vercel_url": "",
+  "checkout_url": null,
+  "deployment_url": "",
+  "github_url": "",
+  "created_at": "2026-04-18",
+  "status": "building"
+}
